@@ -1,6 +1,4 @@
 from fastapi.testclient import TestClient
-import os
-import pytest
 from app.main import app
 
 client = TestClient(app)
